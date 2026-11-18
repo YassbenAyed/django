@@ -1,0 +1,12 @@
+C:\Users\yassi\Downloads\GestionCabinetMedical\GestionCabinetMedical>git remote add origin https://github.com/YassbenAyed/django.git
+C:\Users\yassi\Downloads\GestionCabinetMedical\GestionCabinetMedical>git push -u origin main
+Enumerating objects: 24, done.
+Counting objects: 100% (24/24), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (23/23), done.
+Writing objects: 100% (24/24), 7.79 KiB | 498.00 KiB/s, done.
+Total 24 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), done.
+To  https://github.com/YassbenAyed/django.git
+[new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
